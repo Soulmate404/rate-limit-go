@@ -1,4 +1,4 @@
-module github.com/Soulmate404/rate-limit-go
+module gitea.aistudy666.com/soul/rate-limit-go
 
 go 1.26.3
 
